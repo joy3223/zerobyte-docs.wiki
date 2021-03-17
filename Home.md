@@ -1,6 +1,6 @@
 # Categories
 
 * [Fun](https://github.com/joy3223/zerobyte-docs/wiki/Fun)  
-* [Utility]()  
+* [Utility](https://github.com/joy3223/zerobyte-docs/wiki/Utility)  
 * [Moderation]()  
 * [ServerConfig]()
