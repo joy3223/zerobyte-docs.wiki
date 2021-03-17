@@ -3,4 +3,4 @@
 * Cat - Get a random image of a cat!
 * Dog - Get a random image of a dog!
 
-- More coming in the future
+-- More coming in the future
