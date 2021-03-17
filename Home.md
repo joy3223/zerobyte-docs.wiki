@@ -3,4 +3,4 @@
 * [Fun](https://github.com/joy3223/zerobyte-docs/wiki/Fun)  
 * [Utility](https://github.com/joy3223/zerobyte-docs/wiki/Utility)  
 * [Moderation](https://github.com/joy3223/zerobyte-docs/wiki/Moderation)  
-* [ServerConfig]()
+* [ServerConfig](https://github.com/joy3223/zerobyte-docs/wiki/ServerConfig)
