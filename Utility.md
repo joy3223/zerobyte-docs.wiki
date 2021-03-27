@@ -2,7 +2,7 @@
 
 * Ping - View the bots ping in ms
 * Pfp [User] - Get the pfp of a user in your server
-* ServerInfo - Get the info of the current server your in
-* UserInfo - Get the info of a user in the server your in
+* ServerInfo - Get the info of the current server you're in
+* UserInfo - Get the info of a user in the server you're in
 
 -- More coming in the future
